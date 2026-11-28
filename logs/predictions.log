@@ -1,0 +1,1 @@
+{"request_id": "drift-test", "model_version": "churn_model_2bb41b5b384b42a6b0e5d747b5859c6a.joblib", "prediction": 1, "probability": 0.999997, "latency_ms": 41.47, "features": {"tenure_months": 30, "num_complaints": 30, "avg_session_minutes": 35.0, "plan_type": "basic", "region": "EU"}, "ts": 1795864566}
