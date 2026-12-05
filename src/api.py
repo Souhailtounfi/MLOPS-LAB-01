@@ -1,4 +1,5 @@
 from __future__ import annotations
+from pydantic import field_validator #anomalie
 
 
 """
@@ -69,9 +70,9 @@ class PredictRequest(BaseModel):
         Nombre de plaintes enregistrées (>= 0).
     avg_session_minutes : float
         Durée moyenne de session en minutes (>= 0).
-    plan_type : str
+    plan_type: str = Field(..., min_length=1)
         Type d’abonnement ("basic", "premium", etc.). Normalisé en minuscules.
-    region : str
+    region: str = Field(..., min_length=1)
         Région ("NA", "EU", "AF", "AS", ...). Normalisée en majuscules.
     request_id : Optional[str]
         Identifiant de corrélation optionnel fourni par le client.
