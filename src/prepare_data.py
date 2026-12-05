@@ -248,4 +248,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    print("[INFO] Préparation des données en cours")
     main()
